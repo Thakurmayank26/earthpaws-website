@@ -1,0 +1,5 @@
+
+body { font-family: Arial, sans-serif; background: #f0f8ff; padding: 20px; }
+header { text-align: center; }
+.products { margin-top: 40px; }
+.product-gallery img { width: 150px; margin: 10px; }
